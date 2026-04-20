@@ -1,0 +1,10 @@
+{
+  "name": "saml-parser",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.3",
+    "xpath": "^0.0.34"
+  }
+}
